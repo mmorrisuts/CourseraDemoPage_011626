@@ -1,0 +1,13 @@
+<svg width="600" height="300" viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Yellow face -->
+  <circle cx="300" cy="150" r="120" fill="#FFD700" stroke="#000" stroke-width="3"/>
+  
+  <!-- Left eye -->
+  <circle cx="260" cy="120" r="15" fill="#0066FF"/>
+  
+  <!-- Right eye -->
+  <circle cx="340" cy="120" r="15" fill="#0066FF"/>
+  
+  <!-- Smile -->
+  <path d="M 260 160 Q 300 190 340 160" stroke="#000" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

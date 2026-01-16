@@ -1,0 +1,7 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="200" height="200" fill="#F4E8F8"/>
+  
+  <!-- Letter B -->
+  <text x="100" y="140" font-size="120" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#9933CC">B</text>
+</svg>

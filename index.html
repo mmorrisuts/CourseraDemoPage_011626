@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A sample web page demonstrating HTML structure with header, main content, and footer.">   
+    <title>My Web Page</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Welcome to My Web Page</h1>
+            <button class="hamburger" id="hamburgerMenu" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav role="navigation" id="navMenu" class="nav-menu">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <section id="home">
+            </section>
+            
+            <section id="article">
+                <article class="article">
+                    <h2>The Future of Web Development</h2>
+                    <div class="article-meta">
+                        <span class="article-date">January 16, 2026</span>
+                        <span class="article-author">By Sarah Johnson</span>
+                    </div>
+                    <img src="smiley.svg" alt="Web Development" class="article-image">
+                    <p>Web development continues to evolve at a rapid pace, with new technologies and frameworks emerging regularly. As developers, it's crucial to stay updated with the latest trends and best practices to build efficient and user-friendly applications.</p>
+                    <p>Modern web development encompasses a wide range of technologies, from front-end frameworks like React and Vue.js to back-end solutions with Node.js and Python. The focus has shifted towards creating responsive, accessible, and performant web applications that provide excellent user experiences across all devices.</p>
+                    <h3>Key Trends in 2026</h3>
+                    <ul>
+                        <li><strong>AI Integration:</strong> Artificial intelligence is being integrated into web applications to provide smarter, more personalized experiences.</li>
+                        <li><strong>Progressive Web Apps:</strong> PWAs continue to bridge the gap between web and native applications.</li>
+                        <li><strong>Web Performance:</strong> Optimization techniques like code splitting and lazy loading are becoming standard practice.</li>
+                        <li><strong>Security First:</strong> With increasing cyber threats, security is now a primary concern in web development.</li>
+                    </ul>
+                    <p>As we move forward, it's important for developers to embrace continuous learning and adapt to these changes. The future of web development is exciting, and those who stay ahead of the curve will be well-positioned for success.</p>
+                    <a href="#contact" class="read-more">Have a project in mind? Contact us</a>
+                </article>
+            </section>
+            
+            <section id="contact">
+                <h2>Contact Me</h2>
+                <textarea rows="4" cols="50" disabled>Your feedback is important to us. Please fill out the form below to get in touch.</textarea>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-success" id="successMessage">
+                        <strong>Success!</strong> Thank you for your message. We'll respond to you shortly.
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                        <div class="form-feedback">
+                            <span class="form-error" id="nameError">Please enter a valid name (at least 2 characters)</span>
+                            <span class="form-help" id="nameHelp">Minimum 2 characters required</span>
+                            <span class="form-counter" id="nameCounter"></span>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                        <div class="form-feedback">
+                            <span class="form-error" id="emailError">Please enter a valid email address</span>
+                            <span class="form-help" id="emailHelp">Format: example@domain.com</span>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject:</label>
+                        <input type="text" id="subject" name="subject" placeholder="What is this about?" required>
+                        <div class="form-feedback">
+                            <span class="form-error" id="subjectError">Please enter a subject (at least 3 characters)</span>
+                            <span class="form-help" id="subjectHelp">Minimum 3 characters required</span>
+                            <span class="form-counter" id="subjectCounter"></span>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="6" placeholder="Tell us more..." required></textarea>
+                        <div class="form-feedback">
+                            <span class="form-error" id="messageError">Please enter a message (at least 10 characters)</span>
+                            <span class="form-help" id="messageHelp">Minimum 10 characters required</span>
+                            <span class="form-counter" id="messageCounter"></span>
+                        </div>
+                    </div>
+                    
+                    <div class="captcha-group">
+                        <label for="captchaAnswer">Verification:</label>
+                        <div class="captcha-container">
+                            <span class="captcha-question" id="captchaQuestion"></span>
+                            <input type="text" id="captchaAnswer" name="captchaAnswer" placeholder="Enter your answer" inputmode="numeric" required>
+                        </div>
+                        <span class="form-error" id="captchaError">Incorrect answer. Please try again.</span>
+                        <button type="button" class="captcha-refresh" id="refreshCaptcha" title="Refresh CAPTCHA">
+                            <span>🔄</span>
+                        </button>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </section>
+
+            <section id="about">
+                <h2>About Me</h2>
+                <p>Michael Frank Morris</p>
+            </section>
+
+            <section id="projects">
+                <h2>My Projects</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="web">Web</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile</button>
+                    <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+                </div>
+                <div class="projects-container">
+                    <article class="project-card" data-category="web">
+                        <h3>Project A</h3>
+                        <p>A web application for managing tasks.</p>
+                        <figure>
+                            <img src="A.svg" alt="Project A Screenshot" class="lightbox-image" data-project="Project A">
+                            <figcaption>Screenshot of Project A</figcaption>
+                        </figure>
+                    </article>
+                    <article class="project-card" data-category="ecommerce">
+                        <h3>Project B</h3>
+                        <p>An e-commerce website for local businesses.</p>
+                        <figure>
+                            <img src="B.svg" alt="Project B Screenshot" class="lightbox-image" data-project="Project B">
+                            <figcaption>Screenshot of Project B</figcaption>
+                        </figure>
+                    </article>
+                    <article class="project-card" data-category="mobile">
+                        <h3>Project C</h3>
+                        <p>A mobile app for fitness tracking.</p>
+                        <figure>
+                            <img src="C.svg" alt="Project C Screenshot" class="lightbox-image" data-project="Project C">
+                            <figcaption>Screenshot of Project C</figcaption>
+                        </figure>
+                    </article>
+                </div>
+            </section>
+
+            <section id="skills">
+                <h2>My Skills</h2>
+                <ul>
+                    <li>HTML5 & CSS3</li>
+                    <li>JavaScript & TypeScript</li>
+                    <li>React & Vue.js</li>
+                    <li>Node.js & Express</li>
+                    <li>Python & Django</li>
+                    <li>Database Management (SQL & NoSQL)</li>
+                </ul>
+            </section>
+        </div>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightboxModal" class="lightbox-modal">
+        <span class="lightbox-close">&times;</span>
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="Lightbox Image">
+            <p id="lightboxCaption" class="lightbox-caption"></p>
+        </div>
+        <button class="lightbox-nav lightbox-prev">&#10094;</button>
+        <button class="lightbox-nav lightbox-next">&#10095;</button>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 My Web Page</p>
+    </footer>  
+    <script src="script.js" defer></script>
+</body>
+</html>
